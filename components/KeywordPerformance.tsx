@@ -116,16 +116,16 @@ const top3Oct: KeywordRankInfo[] =
         <h3 className="text-lg font-semibold text-gray-800 mb-4">{title}</h3>
         {keywordsWithChange.length > 0 ? (
           <div className="overflow-x-auto">
-            <table className="w-full text-sm">
+            <table className="w-full text-sm table-fixed">
               <thead className="bg-gray-50 border-b-2 border-gray-300">
                 <tr>
                   <th className="p-3 text-left text-xs font-bold text-gray-600 uppercase">
                     Keyword/Page
                   </th>
-                  <th className="p-3 text-center text-xs font-bold text-gray-600 uppercase">
+                  <th className="p-3 text-center text-xs font-bold text-gray-600 uppercase w-24">
                     Position Change
                   </th>
-                  <th className="p-3 text-center text-xs font-bold text-gray-600 uppercase">
+                  <th className="p-3 text-center text-xs font-bold text-gray-600 uppercase w-24">
              {REPORT_CONFIG.currentMonthName} Rank
                   </th>
                 </tr>
@@ -146,7 +146,7 @@ const top3Oct: KeywordRankInfo[] =
                           }
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-xs text-blue-500 hover:underline truncate block"
+                          className="text-xs text-blue-500 hover:underline block break-all"
                         >
                           {item.url.replace("https://", "").replace("www.", "")}
                         </a>
