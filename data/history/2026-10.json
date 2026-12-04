@@ -1,0 +1,542 @@
+{
+  "meta": {
+    "client": "Splashtop",
+    "reportMonth": "2026-10",
+    "reportDate": "November 4, 2026",
+    "reportTitle": "Backlink Performance Summary Report",
+    "reportSubtitle": "Country: US | Source: Ahrefs, GSC",
+    "baselineLabel": "Dec 2025 (Baseline)",
+    "currentLabel": "October 2026",
+    "currentMonthName": "October",
+    "currentMonthAbbr": "Oct",
+    "linkName": "splashtop-backlinking-dashboard-october2026",
+    "sourceFile": "2026-10 Backlink Performance Dashboard data.docx",
+    "generatedAt": "2026-11-04T11:43:26"
+  },
+  "kpis": {
+    "urlsTracked": 15,
+    "keywordsTracked": 35,
+    "planTotalBacklinks": 480,
+    "totalBacklinks": 423
+  },
+  "businessImpact": [
+    {
+      "title": "Remote Access / Support Keywords",
+      "rows": [
+        {
+          "keyword": "remote access",
+          "baseline": 7,
+          "current": 5
+        },
+        {
+          "keyword": "remote access software",
+          "baseline": 13,
+          "current": 1
+        },
+        {
+          "keyword": "remote support",
+          "baseline": 8,
+          "current": 14
+        },
+        {
+          "keyword": "remote support software",
+          "baseline": 12,
+          "current": 101
+        },
+        {
+          "keyword": "remote desktop",
+          "baseline": 12,
+          "current": 8
+        },
+        {
+          "keyword": "remote desktop software",
+          "baseline": 20,
+          "current": 25
+        }
+      ],
+      "insight": "Remote access keywords continue to show strong performance, with 'remote access software' securing the #1 position and 'remote access' maintaining a top 5 ranking. 'Remote desktop' also improved from position 12 in Dec’25 to 8 in October, entering the top 10."
+    },
+    {
+      "title": "Competitor Comparison Keywords",
+      "rows": [
+        {
+          "keyword": "teamviewer alternative",
+          "baseline": 7,
+          "current": 6
+        },
+        {
+          "keyword": "teamviewer pricing",
+          "baseline": 20,
+          "current": 5
+        },
+        {
+          "keyword": "logmein alternative",
+          "baseline": 22,
+          "current": 10
+        },
+        {
+          "keyword": "logmein pricing",
+          "baseline": 11,
+          "current": 43
+        },
+        {
+          "keyword": "anydesk alternative",
+          "baseline": 20,
+          "current": 6
+        },
+        {
+          "keyword": "anydesk pricing",
+          "baseline": 8,
+          "current": 4
+        }
+      ],
+      "insight": "Most of the competitor keywords showed significant improvement, with 5 keywords now ranking in the top 10 positions."
+    },
+    {
+      "title": " AEM & PM keywords",
+      "rows": [
+        {
+          "keyword": "patch management",
+          "baseline": 62,
+          "current": 8
+        },
+        {
+          "keyword": "patch management software",
+          "baseline": 101,
+          "current": 101
+        },
+        {
+          "keyword": "autonomous endpoint management",
+          "baseline": 14,
+          "current": 6
+        }
+      ],
+      "insight": "Patch management and endpoint management keywords continue to show strong performance, with 2 out of 3 keywords ranking in the top 10 positions."
+    }
+  ],
+  "referringDomains": {
+    "data": [
+      {
+        "name": "DA 71-100",
+        "value": 62,
+        "color": "#14b8a6"
+      },
+      {
+        "name": "DA 41-70",
+        "value": 319,
+        "color": "#3b82f6"
+      },
+      {
+        "name": "DA 25-40",
+        "value": 42,
+        "color": "#22c55e"
+      }
+    ],
+    "qualityStatement": "Approximately 90% of referring domains fall within the DA 41–100 range, reflecting a strong and credible backlink profile supported by a substantial number of high-quality, authoritative referring websites."
+  },
+  "monthlyBacklinkGrowth": [
+    {
+      "month": "Feb",
+      "backlinks": 50
+    },
+    {
+      "month": "Mar",
+      "backlinks": 25
+    },
+    {
+      "month": "Apr",
+      "backlinks": 48
+    },
+    {
+      "month": "May",
+      "backlinks": 83
+    },
+    {
+      "month": "Jun",
+      "backlinks": 32
+    },
+    {
+      "month": "Jul",
+      "backlinks": 108
+    },
+    {
+      "month": "Aug",
+      "backlinks": 36
+    },
+    {
+      "month": "Sep",
+      "backlinks": 40
+    },
+    {
+      "month": "Oct",
+      "backlinks": 1
+    }
+  ],
+  "keywordRanking": {
+    "topFive": {
+      "baseline": 0,
+      "current": 4,
+      "keywords": [
+        {
+          "keyword": "remote access",
+          "url": "https://www.splashtop.com/blog/what-is-remote-access",
+          "baselineRank": 7,
+          "currentRank": 5
+        },
+        {
+          "keyword": "remote access software",
+          "url": "https://www.splashtop.com/products/remote-access",
+          "baselineRank": 13,
+          "currentRank": 1
+        },
+        {
+          "keyword": "teamviewer pricing",
+          "url": "https://www.splashtop.com/blog/teamviewer-pricing-comparison",
+          "baselineRank": 20,
+          "currentRank": 5
+        },
+        {
+          "keyword": "anydesk pricing",
+          "url": "https://www.splashtop.com/blog/anydesk-pricing-comparison",
+          "baselineRank": 8,
+          "currentRank": 4
+        }
+      ]
+    },
+    "firstPage": {
+      "baseline": 4,
+      "current": 10,
+      "baselineKeywords": [
+        {
+          "keyword": "remote desktop",
+          "url": "https://www.splashtop.com/blog/what-is-remote-desktop",
+          "rank": 12
+        },
+        {
+          "keyword": "remote access",
+          "url": "https://www.splashtop.com/blog/what-is-remote-access",
+          "rank": 7
+        },
+        {
+          "keyword": "remote access software",
+          "url": "https://www.splashtop.com/products/remote-access",
+          "rank": 13
+        },
+        {
+          "keyword": "logmein alternative",
+          "url": "https://www.splashtop.com/compare/logmein-alternative",
+          "rank": 22
+        },
+        {
+          "keyword": "teamviewer alternative",
+          "url": "https://www.splashtop.com/compare/teamviewer-alternative",
+          "rank": 7
+        },
+        {
+          "keyword": "teamviewer pricing",
+          "url": "https://www.splashtop.com/blog/teamviewer-pricing-comparison",
+          "rank": 20
+        },
+        {
+          "keyword": "anydesk pricing",
+          "url": "https://www.splashtop.com/blog/anydesk-pricing-comparison",
+          "rank": 8
+        },
+        {
+          "keyword": "anydesk alternative",
+          "url": "https://www.splashtop.com/compare/anydesk-alternative",
+          "rank": 20
+        },
+        {
+          "keyword": "patch management",
+          "url": "https://www.splashtop.com/blog/what-is-patch-management",
+          "rank": 62
+        },
+        {
+          "keyword": "autonomous endpoint management",
+          "url": "https://www.splashtop.com/blog/autonomous-endpoint-management-comprehensive-guide",
+          "rank": 14
+        }
+      ],
+      "currentKeywords": [
+        {
+          "keyword": "remote desktop",
+          "url": "https://www.splashtop.com/blog/what-is-remote-desktop",
+          "rank": 8
+        },
+        {
+          "keyword": "remote access",
+          "url": "https://www.splashtop.com/blog/what-is-remote-access",
+          "rank": 5
+        },
+        {
+          "keyword": "remote access software",
+          "url": "https://www.splashtop.com/products/remote-access",
+          "rank": 1
+        },
+        {
+          "keyword": "teamviewer alternative",
+          "url": "https://www.splashtop.com/compare/teamviewer-alternative",
+          "rank": 6
+        },
+        {
+          "keyword": "teamviewer pricing",
+          "url": "https://www.splashtop.com/blog/teamviewer-pricing-comparison",
+          "rank": 5
+        },
+        {
+          "keyword": "logmein alternative",
+          "url": "https://www.splashtop.com/compare/logmein-alternative",
+          "rank": 10
+        },
+        {
+          "keyword": "anydesk alternative",
+          "url": "https://www.splashtop.com/compare/anydesk-alternative",
+          "rank": 6
+        },
+        {
+          "keyword": "anydesk pricing",
+          "url": "https://www.splashtop.com/blog/anydesk-pricing-comparison",
+          "rank": 4
+        },
+        {
+          "keyword": "patch management",
+          "url": "https://www.splashtop.com/blog/what-is-patch-management",
+          "rank": 8
+        },
+        {
+          "keyword": "autonomous endpoint management",
+          "url": "https://www.splashtop.com/blog/autonomous-endpoint-management-comprehensive-guide",
+          "rank": 6
+        }
+      ]
+    }
+  },
+  "performanceSummary": [
+    {
+      "url": "https://www.splashtop.com/blog/what-is-remote-access",
+      "paChange": 1,
+      "bestKeywordMove": {
+        "keyword": "what is remote access",
+        "change": "+5"
+      },
+      "worstKeywordMove": null,
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/products/remote-access",
+      "paChange": 5,
+      "bestKeywordMove": {
+        "keyword": "remote access software",
+        "change": "+12"
+      },
+      "worstKeywordMove": null,
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/blog/what-is-remote-desktop",
+      "paChange": 7,
+      "bestKeywordMove": null,
+      "worstKeywordMove": {
+        "keyword": "remote desktop",
+        "change": "-9"
+      },
+      "overallStatus": "Negative"
+    },
+    {
+      "url": "https://www.splashtop.com/solutions/remote-desktop",
+      "paChange": 1,
+      "bestKeywordMove": {
+        "keyword": "remote desktop solution",
+        "change": "+28"
+      },
+      "worstKeywordMove": {
+        "keyword": "remote desktop software",
+        "change": "-5"
+      },
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/blog/what-is-remote-support",
+      "paChange": 9,
+      "bestKeywordMove": {
+        "keyword": "remote desktop support",
+        "change": "+8"
+      },
+      "worstKeywordMove": {
+        "keyword": "remote support",
+        "change": "-6"
+      },
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/products/remote-support",
+      "paChange": 3,
+      "bestKeywordMove": null,
+      "worstKeywordMove": null,
+      "overallStatus": "Stable"
+    },
+    {
+      "url": "https://www.splashtop.com/blog/what-is-patch-management",
+      "paChange": 1,
+      "bestKeywordMove": {
+        "keyword": "patch management",
+        "change": "+54"
+      },
+      "worstKeywordMove": null,
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/solutions/patch-management",
+      "paChange": 6,
+      "bestKeywordMove": {
+        "keyword": "patch management solution",
+        "change": "+23"
+      },
+      "worstKeywordMove": {
+        "keyword": "automated patch management solution",
+        "change": "-12"
+      },
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/blog/autonomous-endpoint-management-comprehensive-guide",
+      "paChange": 2,
+      "bestKeywordMove": {
+        "keyword": "autonomous endpoint management",
+        "change": "+8"
+      },
+      "worstKeywordMove": null,
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/compare/teamviewer-alternative",
+      "paChange": 0,
+      "bestKeywordMove": {
+        "keyword": "teamviewer alternative",
+        "change": "+1"
+      },
+      "worstKeywordMove": null,
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/blog/teamviewer-pricing-comparison",
+      "paChange": 0,
+      "bestKeywordMove": {
+        "keyword": "teamviewer pricing",
+        "change": "+15"
+      },
+      "worstKeywordMove": null,
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/compare/anydesk-alternative",
+      "paChange": 0,
+      "bestKeywordMove": {
+        "keyword": "anydesk alternative",
+        "change": "+14"
+      },
+      "worstKeywordMove": null,
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/blog/anydesk-pricing-comparison",
+      "paChange": -12,
+      "bestKeywordMove": {
+        "keyword": "anydesk pricing",
+        "change": "+4"
+      },
+      "worstKeywordMove": null,
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/compare/logmein-alternative",
+      "paChange": 1,
+      "bestKeywordMove": {
+        "keyword": "logmein alternative",
+        "change": "+12"
+      },
+      "worstKeywordMove": null,
+      "overallStatus": "Positive"
+    },
+    {
+      "url": "https://www.splashtop.com/compare/logmein-alternative/pricing",
+      "paChange": -15,
+      "bestKeywordMove": null,
+      "worstKeywordMove": {
+        "keyword": "logmein pricing",
+        "change": "-32"
+      },
+      "overallStatus": "Negative"
+    }
+  ],
+  "acquisitionSheetUrl": "https://docs.google.com/spreadsheets/d/1n4DS4gZ-HHtsGh5CXGdxUHXd8dlTbX01LcWD3OHnGxM/edit?usp=sharing",
+  "keyFindings": [
+    {
+      "description": "First-page keyword visibility expanded in October, **with 10 out of 15 target keywords ranking in the top 10 positions**, reflecting stronger organic search presence."
+    },
+    {
+      "description": "**'Remote access software' achieved the #1 ranking in October**, marking a strong recovery after remaining unranked for several months."
+    },
+    {
+      "description": "**Competitor keywords continue to show strong performance**, with 5 out of 6 keywords ranking in the top 10 positions, including 2 keywords in the top 5."
+    },
+    {
+      "description": "The backlink profile continues to maintain strong domain quality, **with approximately 90% of referring domains having a DA between 41–100**."
+    }
+  ],
+  "highlights": [
+    {
+      "title": "“Remote Access” Maintains Top 5 Search Visibility",
+      "description": "Splashtop continues to hold a Top 5 position for the “remote access” keyword after recovering from temporary volatility caused by the spam update. Consistent acquisition of high-quality backlinks continues to support its ranking performance.",
+      "image": "/reports/2026-10/highlight-1-remote-access-maintains-top-5.png"
+    },
+    {
+      "title": "Strong Top 5 Presence for “TeamViewer Pricing”",
+      "description": "Splashtop continues to maintain Top 5 visibility for “TeamViewer pricing” despite intermittent ranking fluctuations, keeping its comparison page prominent for users evaluating TeamViewer pricing alternatives.",
+      "image": "/reports/2026-10/highlight-2-strong-top-5-presence-for-team.png"
+    },
+    {
+      "title": "Sustained Top 5 Visibility for “AnyDesk Pricing”",
+      "description": "Splashtop continues to maintain strong Top 5 visibility for “AnyDesk pricing,” keeping its comparison content prominent in search results for users evaluating AnyDesk and its alternatives.",
+      "image": "/reports/2026-10/highlight-3-sustained-top-5-visibility-for.png"
+    },
+    {
+      "title": "“LogMeIn Alternative” Breaks into the Top 6",
+      "description": "Splashtop’s “LogMeIn alternative” page has moved from outside the Top 100 to sustained Top 5 visibility, with the ranking remaining consistently strong following the initial improvement.",
+      "image": "/reports/2026-10/highlight-4-logmein-alternative-breaks-int.png"
+    }
+  ],
+  "llmHighlights": [
+    {
+      "title": "Strongest AI Visibility Across Key Categories",
+      "description": "Splashtop achieves AI visibility across 8 of the 10 tracked priority topics, with first position across 7 topics, demonstrating broad and consistent presence across key solution categories.",
+      "image": "/reports/2026-10/llm-1-strongest-ai-visibility-across.png"
+    },
+    {
+      "title": "Splashtop Leads AI Brand Mentions Across 10 Topics",
+      "description": "Splashtop accounted for 27.2% of brand mentions across 10 tracked categories, securing the largest overall share among competitors and establishing itself as the most prominent brand in the tracked AI conversations.",
+      "image": "/reports/2026-10/llm-2-splashtop-leads-ai-brand-menti.png"
+    },
+    {
+      "title": "Leading AI Citation Share in Remote Access",
+      "description": "Splashtop secured the highest share of AI-generated website citations in the Remote Access category at 28.3%, establishing a clear lead over tracked competitors and reinforcing its authority across AI-generated responses.",
+      "image": "/reports/2026-10/llm-3-leading-ai-citation-share-in-r.png"
+    },
+    {
+      "title": "Remote Desktop Queries Drive Strong AI Citation Presence",
+      "description": "Splashtop accounts for 33.3% of AI-generated website citations across tracked Remote Desktop prompts, securing the largest share among competitors and strengthening its authority in AI-generated discussions around the category.",
+      "image": "/reports/2026-10/llm-4-remote-desktop-queries-drive-s.png"
+    },
+    {
+      "title": "High AI Citation Share in Remote Support",
+      "description": "Splashtop captured 30.3% of AI website citations for Remote Support, approximately 1.3x the share of the next competitor, highlighting its strong citation presence across the category.",
+      "image": "/reports/2026-10/llm-5-high-ai-citation-share-in-remo.png"
+    },
+    {
+      "title": "Dominant AI Brand Presence in AEM",
+      "description": "Splashtop captures 42.9% of AI brand mentions in the AEM category, nearly 2x the next competitor, highlighting a significant lead in AI-generated AEM discussions.",
+      "image": "/reports/2026-10/llm-6-dominant-ai-brand-presence-in.png"
+    }
+  ]
+}

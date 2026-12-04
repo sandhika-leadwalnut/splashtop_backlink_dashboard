@@ -59,6 +59,7 @@ const HighlightsSection = () => {
         ))}
 
         {/* LLM Highlights */}
+        {llmHighlightsData.length > 0 && (
         <div className="mt-20 border-t pt-12">
           <h2 className="text-3xl font-bold text-gray-900">LLM Highlights</h2>
           <div className="w-20 h-1 bg-indigo-600 mt-3 rounded-full mb-10"></div>
@@ -99,6 +100,7 @@ const HighlightsSection = () => {
             </div>
           ))}
         </div>
+        )}
       </div>
     </div>
   );
