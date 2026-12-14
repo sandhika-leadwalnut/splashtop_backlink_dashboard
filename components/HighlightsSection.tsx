@@ -87,7 +87,7 @@ const HighlightsSection = () => {
               {item.image && (
                 <div className="mt-8 flex justify-center">
                   <div
-                    className={`w-full ${index === 0 ? "max-w-4xl" : "max-w-2xl"} border-2 border-gray-300 rounded-2xl overflow-hidden shadow-md bg-white p-4`}
+                    className={`w-full max-w-4xl border-2 border-gray-300 rounded-2xl overflow-hidden shadow-md bg-white p-4`}
                   >
                     <img
                       src={item.image}
