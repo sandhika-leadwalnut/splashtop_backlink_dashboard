@@ -2,7 +2,7 @@
   "meta": {
     "client": "Splashtop",
     "reportMonth": "2026-11",
-    "reportDate": "December 4, 2026",
+    "reportDate": "December 14, 2026",
     "reportTitle": "Backlink Performance Summary Report",
     "reportSubtitle": "Country: US | Source: Ahrefs, GSC",
     "baselineLabel": "Dec 2025 (Baseline)",
@@ -11,12 +11,12 @@
     "currentMonthAbbr": "Nov",
     "linkName": "splashtop-backlinking-dashboard-november2026",
     "sourceFile": "2026-11 Backlink Performance Dashboard data.docx",
-    "generatedAt": "2026-12-04T10:56:04"
+    "generatedAt": "2026-12-14T13:35:12"
   },
   "kpis": {
     "urlsTracked": 15,
     "keywordsTracked": 35,
-    "planTotalBacklinks": 435,
+    "planTotalBacklinks": 480,
     "totalBacklinks": 437
   },
   "businessImpact": [
@@ -436,24 +436,55 @@
   "highlights": [
     {
       "title": "“Remote Access” Maintains Top 5 Search Visibility",
-      "description": "Splashtop continues to hold a Top 5 position for the “remote access” keyword after recovering from temporary volatility caused by the spam update. Consistent acquisition of high-quality backlinks continues to support its ranking performance.",
+      "description": "Splashtop's “remote access” page has maintained Top 5 search visibility throughout most of the year, reinforcing its strong organic presence for this priority business keyword.",
       "image": "/reports/2026-11/highlight-1-remote-access-maintains-top-5.png"
     },
     {
-      "title": "Strong Top 5 Presence for “TeamViewer Pricing”",
-      "description": "Splashtop continues to maintain Top 5 visibility for “TeamViewer pricing” despite intermittent ranking fluctuations, keeping its comparison page prominent for users evaluating TeamViewer pricing alternatives.",
-      "image": "/reports/2026-11/highlight-2-strong-top-5-presence-for-team.png"
+      "title": "Sustained Top 5 Visibility for “Patch Management”",
+      "description": "Splashtop continues to maintain a Top 5 position for “patch management,” sustaining strong organic search visibility and reinforcing its presence in this high-value solution category.",
+      "image": "/reports/2026-11/highlight-2-sustained-top-5-visibility-for.png"
     },
     {
-      "title": "Sustained Top 5 Visibility for “AnyDesk Pricing”",
+      "title": "Strong Search Presence for TeamViewer Pricing",
+      "description": "Splashtop continues to rank within the Top 5 for “TeamViewer pricing,” keeping its comparison page visible to users researching TeamViewer's pricing and evaluating alternatives.",
+      "image": "/reports/2026-11/highlight-3-strong-search-presence-for-tea.png"
+    },
+    {
+      "title": "Top-Ranking Presence in “AnyDesk Pricing” Searches",
       "description": "Splashtop continues to maintain strong Top 5 visibility for “AnyDesk pricing,” keeping its comparison content prominent in search results for users evaluating AnyDesk and its alternatives.",
-      "image": "/reports/2026-11/highlight-3-sustained-top-5-visibility-for.png"
-    },
-    {
-      "title": "“LogMeIn Alternative” Breaks into the Top 6",
-      "description": "Splashtop’s “LogMeIn alternative” page has moved from outside the Top 100 to sustained Top 5 visibility, with the ranking remaining consistently strong following the initial improvement.",
-      "image": "/reports/2026-11/highlight-4-logmein-alternative-breaks-int.png"
+      "image": "/reports/2026-11/highlight-4-top-ranking-presence-in-anydes.png"
     }
   ],
-  "llmHighlights": []
+  "llmHighlights": [
+    {
+      "title": "Strong Brand Presence Across Tracked AI Categories",
+      "description": "Splashtop ranks in the Top 2 across 8 of 10 tracked AI categories, securing the #1 position in 5 categories, demonstrating strong brand visibility across AI-generated conversations and consistent presence across key solution categories.",
+      "image": "/reports/2026-11/llm-1-strong-brand-presence-across-t.png"
+    },
+    {
+      "title": "Splashtop Leads AI Brand Mentions Across 10 Topics",
+      "description": "Splashtop accounted for 26.9% of AI brand mentions across 10 tracked categories, securing the largest overall share among competitors and establishing itself as the most prominent brand in tracked AI conversations.",
+      "image": "/reports/2026-11/llm-2-splashtop-leads-ai-brand-menti.png"
+    },
+    {
+      "title": "Leading AI Website Citation Share Across Tracked Categories",
+      "description": "Splashtop's website captured 34.3% of AI citations across 10 tracked categories, securing approximately 2x the citation share of the next competitor, TeamViewer, and establishing a strong lead in AI search visibility.",
+      "image": "/reports/2026-11/llm-3-leading-ai-website-citation-sh.png"
+    },
+    {
+      "title": "Clear Citation Advantage in Remote Access AI Searches",
+      "description": "Splashtop secured the highest share of AI-generated website citations in the Remote Access category at 28.6%, establishing a clear lead over tracked competitors and reinforcing its authority across AI-generated responses.",
+      "image": "/reports/2026-11/llm-4-clear-citation-advantage-in-re.png"
+    },
+    {
+      "title": "High Citation Visibility in Remote Support Category",
+      "description": "Splashtop's website secured 29.5% of citations in remote support-related AI responses, maintaining the highest citation share among tracked competitors and strengthening its visibility in AI-generated results.",
+      "image": "/reports/2026-11/llm-5-high-citation-visibility-in-re.png"
+    },
+    {
+      "title": "Dominant AI Brand Presence in AEM",
+      "description": "Splashtop secured 32.9% of AI brand mentions, approximately 1.5x the share of the next competitor, NinjaOne, reinforcing its strong position in AEM-related AI conversations.",
+      "image": "/reports/2026-11/llm-6-dominant-ai-brand-presence-in.png"
+    }
+  ]
 }
