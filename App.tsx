@@ -42,7 +42,7 @@ const App: React.FC = () => {
     <div className="min-h-screen bg-gray-50 text-gray-800 font-sans">
       <Header />
       <main className="max-w-7xl mx-auto px-5 md:px-8 py-4 md:py-8">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-[1fr_1fr_1.3fr_1.3fr] gap-6 mb-8">
           <SummaryCard
             icon={
               <i className="fa-solid fa-file-lines text-3xl text-blue-500"></i>
